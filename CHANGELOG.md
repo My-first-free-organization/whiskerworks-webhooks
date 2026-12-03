@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 159
-- webhooks: maintenance and dependency updates (2026-12-03 13:46)
+## Sprint 160
+- webhooks: maintenance and dependency updates (2026-12-03 17:50)
